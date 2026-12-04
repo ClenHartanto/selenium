@@ -1,4 +1,4 @@
-﻿# Hockey team scraper
+﻿# Selenium Train Project 
 
 ## Run
 
