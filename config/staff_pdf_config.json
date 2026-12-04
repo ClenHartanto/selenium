@@ -1,0 +1,32 @@
+{
+  "data_json": "output/json/tacoma_staff_first_25.json",
+  "template_pdf": "template/staff_directory_form.pdf",
+  "output_dir": "output/pdf/tacoma_staff",
+  "input_encoding": "utf-8",
+  "expected_minimum_records": 1,
+  "filename": {
+    "invalid_characters_pattern": "[^A-Za-z0-9._-]+",
+    "replacement": "_",
+    "strip_characters": "._",
+    "fallback_name": "person",
+    "index_start": 1,
+    "index_width": 2,
+    "extension": ".pdf"
+  },
+  "form": {
+    "missing_value": "N/A",
+    "text_color": "#17324d",
+    "font_name": "Helvetica",
+    "font_size": 10,
+    "paragraph_style_name": "form_value",
+    "line_leading": 12,
+    "fields": [
+      {"key": "name", "x": 48, "top": 658, "width": 500, "max_height": 20},
+      {"key": "title", "x": 48, "top": 606, "width": 500, "max_height": 42},
+      {"key": "email", "x": 48, "top": 501, "width": 500, "max_height": 20},
+      {"key": "phone", "x": 48, "top": 449, "width": 500, "max_height": 20},
+      {"key": "department", "x": 48, "top": 347, "width": 500, "max_height": 38},
+      {"key": "location", "x": 48, "top": 295, "width": 500, "max_height": 28}
+    ]
+  }
+}
