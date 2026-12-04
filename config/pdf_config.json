@@ -1,0 +1,39 @@
+{
+  "template_pdf": "template/team_stats_form_template.pdf",
+  "data_json": "output/json/hockey_teams_first_25.json",
+  "output_dir": "output/pdf",
+  "expected_records": 25,
+  "filename": {
+    "invalid_characters_pattern": "[^A-Za-z0-9._-]+",
+    "replacement": "_",
+    "strip_characters": "._",
+    "season_fallback": "unknown",
+    "separator": "-",
+    "extension": ".pdf"
+  },
+  "form": {
+    "text_color": "#17324d",
+    "font_name": "Helvetica",
+    "font_size": 11,
+    "footer_font_size": 9,
+    "fields": [
+      {"x": 48, "y": 653, "key": "team"},
+      {"x": 48, "y": 601, "key": "year"},
+      {"x": 310, "y": 601, "key": "league"},
+      {"x": 48, "y": 499, "key": "wins"},
+      {"x": 222, "y": 499, "key": "losses"},
+      {"x": 397, "y": 499, "key": "ot_losses"},
+      {"x": 48, "y": 447, "key": "win_pct"},
+      {"x": 48, "y": 347, "key": "goals_for"},
+      {"x": 222, "y": 347, "key": "goals_against"},
+      {"x": 397, "y": 347, "key": "plus_minus"}
+    ],
+    "league_value": "NHL",
+    "empty_value": "N/A",
+    "plus_minus_format": "{:+d}",
+    "completed_by_value": "Selenium",
+    "completed_by_position": [48, 112],
+    "date_position": [310, 112],
+    "date_format": "%d-%m-%Y %H:%M:%S"
+  }
+}

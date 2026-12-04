@@ -1,0 +1,27 @@
+{
+  "url": "https://www.scrapethissite.com/",
+  "wait_timeout_seconds": 25,
+  "expected_rows": 25,
+  "selectors": {
+    "sandbox_link": "//a[normalize-space()='Sandbox']",
+    "hockey_page_link": "//a[normalize-space()='Hockey Teams: Forms, Searching and Pagination']",
+    "table": "//table",
+    "rows": "./tbody/tr",
+    "cells": "./td"
+  },
+  "fields": [
+    "team",
+    "year",
+    "wins",
+    "losses",
+    "ot_losses",
+    "win_pct",
+    "goals_for",
+    "goals_against",
+    "plus_minus"
+  ],
+  "output_json": "output/json/hockey_teams_first_25.json",
+  "browser_arguments": ["--headless=new"],
+  "json_indent": 2,
+  "json_ensure_ascii": false
+}
