@@ -1,0 +1,22 @@
+{
+  "url": "https://crm2.univ-lorraine.fr/les-membres",
+  "wait_timeout_seconds": 30,
+  "expected_rows": 25,
+  "browser_arguments": ["--headless=new"],
+  "selectors": {
+    "table": "//table[.//tbody/tr]",
+    "headers": "./thead/tr/th",
+    "rows": "./tbody/tr",
+    "cells": "./td"
+  },
+  "header_key_normalization": {
+    "pattern": "[^a-z0-9]+",
+    "replacement": "_",
+    "strip_characters": "_"
+  },
+  "fallback_column_key_template": "column_{index}",
+  "output_json": "output/json/univ_lorraine_members_first_25.json",
+  "json_indent": 2,
+  "json_ensure_ascii": false,
+  "json_trailing_newline": "\n"
+}

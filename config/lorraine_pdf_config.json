@@ -1,0 +1,30 @@
+{
+  "data_json": "output/json/univ_lorraine_members_first_25.json",
+  "template_pdf": "template/simple_form.pdf",
+  "output_dir": "output/pdf/lorraine_members",
+  "input_encoding": "utf-8",
+  "minimum_records": 1,
+  "missing_value": "N/A",
+  "form": {
+    "style_name": "form_value",
+    "font_name": "Helvetica",
+    "font_size": 11,
+    "line_leading": 13,
+    "text_color": "#17324d",
+    "fields": [
+      {"key": "column_1", "x": 56, "top": 676, "max_height": 22},
+      {"key": "column_2", "x": 56, "top": 596, "max_height": 22},
+      {"key": "column_3", "x": 56, "top": 516, "max_height": 36}
+    ],
+    "right_margin": 40
+  },
+  "filename": {
+    "invalid_characters_pattern": "[^A-Za-z0-9._-]+",
+    "replacement": "_",
+    "strip_characters": "._",
+    "fallback_name": "person",
+    "index_start": 1,
+    "index_width": 2,
+    "pattern": "{index}_{name}.pdf"
+  }
+}

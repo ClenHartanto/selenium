@@ -13,3 +13,12 @@ To generate staff directory forms from the Tacoma JSON, run: python src\fill_sta
 
 Staff PDF paths, layout, and styling are configured in config\staff_pdf_config.json.
 
+
+University of Lorraine scraper settings are in config\lorraine_config.json.
+
+
+To create one simple form per Lorraine member, run: python src\fill_lorraine_template.py. PDFs are written to output\pdf\lorraine_members.
+
+
+Lorraine member PDF paths, layout, and naming are configured in config\lorraine_pdf_config.json.
+
