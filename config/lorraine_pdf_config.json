@@ -12,19 +12,40 @@
     "line_leading": 13,
     "text_color": "#17324d",
     "fields": [
-      {"key": "column_1", "x": 56, "top": 676, "max_height": 22},
-      {"key": "column_2", "x": 56, "top": 596, "max_height": 22},
-      {"key": "column_3", "x": 56, "top": 516, "max_height": 36}
+      {
+        "key": "nom",
+        "x": 56,
+        "top": 676,
+        "max_height": 22
+        
+      },
+      {
+        "key": "email",
+        "x": 56,
+        "top": 596,
+        "max_height": 22
+      },
+      {
+        "key": "fonction",
+        "x": 56,
+        "top": 516,
+        "max_height": 36
+      }
     ],
-    "right_margin": 40
+    "right_margin": 40,
+    "page_number": {
+      "x": 520,
+      "y": 30,
+      "font_size": 9,
+      "start": 1,
+      "format": "Page {number}"
+    }
   },
   "filename": {
-    "invalid_characters_pattern": "[^A-Za-z0-9._-]+",
-    "replacement": "_",
-    "strip_characters": "._",
     "fallback_name": "person",
     "index_start": 1,
     "index_width": 2,
-    "pattern": "{index}_{name}.pdf"
+    "pattern": "{index}_{name}.pdf",
+    "name_field_key": "nom"
   }
 }

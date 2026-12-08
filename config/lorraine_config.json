@@ -5,7 +5,7 @@
   "browser_arguments": ["--headless=new"],
   "selectors": {
     "table": "//table[.//tbody/tr]",
-    "headers": "./thead/tr/th",
+    "headers": "./tbody/tr/th",
     "rows": "./tbody/tr",
     "cells": "./td"
   },
