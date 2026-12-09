@@ -22,3 +22,6 @@ To create one simple form per Lorraine member, run: python src\fill_lorraine_tem
 
 Lorraine member PDF paths, layout, and naming are configured in config\lorraine_pdf_config.json.
 
+
+Profile PDF paths, field mappings, layout detection, styling, and naming are configured in config\profile_pdf_config.json.
+

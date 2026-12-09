@@ -1,0 +1,92 @@
+{
+  "data_json": "output/json/synthetic_profiles.json",
+  "template_pdf": "template/profile_data_form.pdf",
+  "output_dir": "output/pdf/profiles",
+  "encoding": "utf-8",
+  "expected_pages": 2,
+  "missing_value": "N/A",
+  "detection": {
+    "default_font_name": "Helvetica",
+    "bbox_bottom_factor": 0.25,
+    "bbox_top_factor": 0.8,
+    "horizontal_line_y_tolerance": 0.1,
+    "underline_left_tolerance": 1,
+    "underline_baseline_tolerance": 5,
+    "box_left_tolerance": 5,
+    "box_minimum_width": 100,
+    "box_maximum_heading_gap": 45
+  },
+  "text": {
+    "font_name": "Helvetica",
+    "font_size": 9,
+    "line_leading": 11,
+    "color": "#17324d",
+    "paragraph_style_name": "profile_value",
+    "box_max_height": 80,
+    "box_padding": 12,
+    "box_text_offset": -12
+  },
+  "gender_mark": {
+    "profile_path": ["personal_details", "gender"],
+    "options": {
+      "male": "Male",
+      "female": "Female"
+    },
+    "text": "X",
+    "font_name": "Helvetica-Bold",
+    "font_size": 10,
+    "left_offset": 14
+  },
+  "pages": [
+    {
+      "fields": [
+        {"label": "First Name", "path": ["personal_details", "first_name"]},
+        {"label": "Last Name", "path": ["personal_details", "last_name"]},
+        {"label": "Date of Birth", "path": ["personal_details", "date_of_birth"]},
+        {"label": "Nationality", "path": ["personal_details", "nationality"]},
+        {"label": "Email", "path": ["contact_information", "email"]},
+        {"label": "Phone", "path": ["contact_information", "phone"], "occurrence": 0},
+        {"label": "Street Address", "path": ["contact_information", "street_address"]},
+        {"label": "City", "path": ["contact_information", "city"]},
+        {"label": "Postal Code", "path": ["contact_information", "postal_code"]},
+        {"label": "Country", "path": ["contact_information", "country"]},
+        {"label": "Name", "path": ["emergency_contact", "name"]},
+        {"label": "Relationship", "path": ["emergency_contact", "relationship"]},
+        {"label": "Phone", "path": ["emergency_contact", "phone"], "occurrence": 1}
+      ]
+    },
+    {
+      "fields": [
+        {"label": "Job Title", "path": ["current_position", "job_title"]},
+        {"label": "Department", "path": ["current_position", "department"]},
+        {"label": "Employer / Org.", "path": ["current_position", "employer_organization"]},
+        {"label": "Work Email", "path": ["current_position", "work_email"]},
+        {"label": "Start Date", "path": ["current_position", "start_date"]},
+        {"label": "Highest Degree", "path": ["education", "highest_degree"]},
+        {"label": "Field of Study", "path": ["education", "field_of_study"]},
+        {"label": "Institution", "path": ["education", "institution"]},
+        {"label": "Year Completed", "path": ["education", "year_completed"]},
+        {"label": "Date", "path": ["date"]}
+      ],
+      "boxes": [
+        {"heading": "SKILLS & EXPERIENCE", "path": ["skills_experience"]},
+        {"heading": "NOTES", "path": ["notes"]}
+      ]
+    }
+  ],
+  "filename": {
+    "cleanup_glob": "profile_*.pdf",
+    "name_paths": [
+      ["personal_details", "first_name"],
+      ["personal_details", "last_name"]
+    ],
+    "name_separator": " ",
+    "invalid_characters_pattern": "[^A-Za-z0-9._-]+",
+    "replacement": "_",
+    "strip_characters": "._",
+    "fallback_name": "person",
+    "index_start": 1,
+    "index_width": 2,
+    "pattern": "profile_{index}_{name}.pdf"
+  }
+}

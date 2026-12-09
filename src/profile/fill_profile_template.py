@@ -1,0 +1,224 @@
+﻿"""Fill profile forms using label and underline bounds detected from the PDF template."""
+from io import BytesIO
+from pathlib import Path
+import json
+import re
+from xml.sax.saxutils import escape
+
+from pypdf import PdfReader, PdfWriter
+from pypdf.generic import ContentStream
+from reportlab.lib.colors import HexColor
+from reportlab.pdfbase.pdfmetrics import stringWidth
+from reportlab.pdfgen import canvas
+from reportlab.lib.styles import ParagraphStyle
+from reportlab.platypus import Paragraph
+
+PROJECT_ROOT = Path(__file__).resolve().parents[2]
+CONFIG_PATH = PROJECT_ROOT / "config" / "profile_pdf_config.json"
+
+
+def load_config():
+    with CONFIG_PATH.open(encoding="utf-8-sig") as source:
+        return json.load(source)
+
+
+def get_value(record, path):
+    for key in path:
+        record = record[key]
+    return record
+
+
+def detect_template(page, reader, config):
+    """Extract text bounding boxes and horizontal input lines from a template page."""
+    settings = config["detection"]
+    labels = {}
+
+    def collect_text(text, cm, tm, font, font_size):
+        label = text.strip()
+        if not label:
+            return
+        font_name = str(
+            font.get("/BaseFont", f"/{settings['default_font_name']}")
+        ).lstrip("/")
+        left, baseline = float(tm[4]), float(tm[5])
+        width = stringWidth(label, font_name, font_size)
+        labels.setdefault(label, []).append({
+            "left": left,
+            "right": left + width,
+            "baseline": baseline,
+            "bottom": baseline - font_size * settings["bbox_bottom_factor"],
+            "top": baseline + font_size * settings["bbox_top_factor"],
+        })
+
+    page.extract_text(visitor_text=collect_text)
+    lines = []
+    current = None
+    for operands, operator in ContentStream(page.get_contents(), reader).operations:
+        if operator == b"m":
+            current = (float(operands[0]), float(operands[1]))
+        elif operator == b"l" and current:
+            end = (float(operands[0]), float(operands[1]))
+            if (
+                abs(current[1] - end[1]) < settings["horizontal_line_y_tolerance"]
+                and end[0] > current[0]
+            ):
+                lines.append({"left": current[0], "right": end[0], "y": current[1]})
+            current = end
+    return labels, lines
+
+
+def find_label(labels, text, occurrence=0):
+    matches = labels.get(text, [])
+    if len(matches) <= occurrence:
+        raise ValueError(f"Template label not found: {text}")
+    return matches[occurrence]
+
+
+def find_input_line(label_box, lines, config):
+    settings = config["detection"]
+    candidates = [
+        line for line in lines
+        if line["left"] >= label_box["right"] - settings["underline_left_tolerance"]
+        and abs(line["y"] - label_box["baseline"])
+        <= settings["underline_baseline_tolerance"]
+    ]
+    if not candidates:
+        raise ValueError("No underline found to the right of a template label")
+    return min(candidates, key=lambda line: abs(line["y"] - label_box["baseline"]))
+
+
+def draw_labeled_value(page_canvas, labels, lines, field, profile, config):
+    label_box = find_label(labels, field["label"], field.get("occurrence", 0))
+    line = find_input_line(label_box, lines, config)
+    text = config["text"]
+    value = get_value(profile, field["path"])
+    page_canvas.setFont(text["font_name"], text["font_size"])
+    page_canvas.setFillColor(HexColor(text["color"]))
+    page_canvas.drawString(
+        line["left"],
+        label_box["baseline"],
+        str(value or config["missing_value"]),
+    )
+
+
+def find_box_start(label_box, lines, config):
+    settings = config["detection"]
+    candidates = [
+        line for line in lines
+        if line["left"] <= label_box["left"] + settings["box_left_tolerance"]
+        and line["right"] > label_box["left"] + settings["box_minimum_width"]
+        and 0 < label_box["baseline"] - line["y"] < settings["box_maximum_heading_gap"]
+    ]
+    if not candidates:
+        raise ValueError("No input box found below a template section heading")
+    return max(candidates, key=lambda line: line["y"])
+
+
+def draw_boxed_value(page_canvas, labels, lines, box, profile, config, style):
+    heading_box = find_label(labels, box["heading"])
+    top_line = find_box_start(heading_box, lines, config)
+    text = config["text"]
+    value = get_value(profile, box["path"])
+    paragraph = Paragraph(escape(str(value or config["missing_value"])), style)
+    width = top_line["right"] - top_line["left"] - 2 * text["box_padding"]
+    _, height = paragraph.wrap(width, text["box_max_height"])
+    paragraph.drawOn(
+        page_canvas,
+        top_line["left"] + text["box_padding"],
+        top_line["y"] - text["box_text_offset"] - height,
+    )
+
+
+def draw_gender_mark(page_canvas, labels, profile, config):
+    settings = config["gender_mark"]
+    gender = str(get_value(profile, settings["profile_path"])).casefold()
+    option = settings["options"].get(gender)
+    if option:
+        option_box = find_label(labels, option)
+        page_canvas.setFont(settings["font_name"], settings["font_size"])
+        page_canvas.drawString(
+            option_box["left"] - settings["left_offset"],
+            option_box["baseline"],
+            settings["text"],
+        )
+
+
+def main():
+    config = load_config()
+    data_path = PROJECT_ROOT / config["data_json"]
+    template_path = PROJECT_ROOT / config["template_pdf"]
+    output_dir = PROJECT_ROOT / config["output_dir"]
+
+    with data_path.open(encoding=config["encoding"]) as source:
+        profiles = json.load(source)
+    if not profiles:
+        raise SystemExit(f"No profiles found in {data_path}")
+
+    template_reader = PdfReader(str(template_path))
+    if len(template_reader.pages) != config["expected_pages"]:
+        raise ValueError(
+            f"Expected {config['expected_pages']} template pages; "
+            f"found {len(template_reader.pages)}"
+        )
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    for old_pdf in output_dir.glob(config["filename"]["cleanup_glob"]):
+        old_pdf.unlink()
+
+    filename_config = config["filename"]
+    text_config = config["text"]
+    style = ParagraphStyle(
+        text_config["paragraph_style_name"],
+        fontName=text_config["font_name"],
+        fontSize=text_config["font_size"],
+        leading=text_config["line_leading"],
+        textColor=HexColor(text_config["color"]),
+    )
+
+    for index, profile in enumerate(profiles, start=filename_config["index_start"]):
+        writer = PdfWriter()
+        for page_index, page_config in enumerate(config["pages"]):
+            reader = PdfReader(str(template_path))
+            template_page = reader.pages[page_index]
+            labels, lines = detect_template(template_page, reader, config)
+            page_size = (
+                float(template_page.mediabox.width),
+                float(template_page.mediabox.height),
+            )
+            overlay_buffer = BytesIO()
+            page_canvas = canvas.Canvas(overlay_buffer, pagesize=page_size)
+
+            for field in page_config["fields"]:
+                draw_labeled_value(page_canvas, labels, lines, field, profile, config)
+            if page_index == 0:
+                draw_gender_mark(page_canvas, labels, profile, config)
+            for box in page_config.get("boxes", []):
+                draw_boxed_value(page_canvas, labels, lines, box, profile, config, style)
+
+            page_canvas.save()
+            overlay_buffer.seek(0)
+            template_page.merge_page(PdfReader(overlay_buffer).pages[0])
+            writer.add_page(template_page)
+
+        name_parts = [
+            str(get_value(profile, path))
+            for path in filename_config["name_paths"]
+        ]
+        full_name = filename_config["name_separator"].join(name_parts)
+        safe_name = re.sub(
+            filename_config["invalid_characters_pattern"],
+            filename_config["replacement"],
+            full_name,
+        ).strip(filename_config["strip_characters"]) or filename_config["fallback_name"]
+        index_text = str(index).zfill(filename_config["index_width"])
+        output_name = filename_config["pattern"].format(index=index_text, name=safe_name)
+        output_path = output_dir / output_name
+        with output_path.open("wb") as destination:
+            writer.write(destination)
+        print(f"Created profile {index_text}")
+
+    print(f"Created {len(profiles)} profile PDFs in {output_dir}")
+
+
+if __name__ == "__main__":
+    main()
