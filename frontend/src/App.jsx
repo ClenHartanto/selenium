@@ -1,4 +1,4 @@
-﻿import { useEffect, useState } from "react";
+import { useEffect, useState } from "react";
 import DashboardPage from "./pages/dashboard/DashboardPage.jsx";
 import LoginPage from "./pages/login/LoginPage.jsx";
 import ThemeToggle from "./ThemeToggle.jsx";
@@ -29,6 +29,10 @@ export default function App() {
     });
   }
   const [authenticated, setAuthenticated] = useState(() => window.sessionStorage.getItem("profiles-authenticated") === "true");
+  useEffect(() => {
+    const pageName = path === "/dashboard" || (path === "/" && authenticated) ? "Dashboard" : "Login";
+    document.title = `PeopleLedger | ${pageName}`;
+  }, [path, authenticated]);
   useEffect(() => {
     if (path === "/dashboard" && !authenticated) navigate("/login", true);
     else if (path === "/login" && authenticated) navigate("/dashboard", true);
