@@ -1,0 +1,2 @@
+[console_scripts]
+hockey-scraper = my_automation.cli:main

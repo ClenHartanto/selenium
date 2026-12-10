@@ -1,0 +1,197 @@
+{
+  "url": "http://localhost:5173/",
+  "output": "data/output/scraped_profiles.json",
+  "timeout": 10,
+  "max_pages": 100,
+  "retries": 2,
+  "default_username": "admin",
+  "default_password": "admin123",
+  "selectors": {
+    "username": {
+      "by": "XPATH",
+      "value": "//*[@id=\"username\"]"
+    },
+    "password": {
+      "by": "XPATH",
+      "value": "//*[@id=\"password\"]"
+    },
+    "login_button": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" login-button \")]"
+    },
+    "login_error": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" form-error \")]"
+    },
+    "table": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" table-scroll \")]//table"
+    },
+    "rows": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" table-scroll \")]//table/tbody/tr"
+    },
+    "row_detail_button": {
+      "by": "XPATH",
+      "value": ".//*[contains(concat(\" \", normalize-space(@class), \" \"), \" detail-button \")]"
+    },
+    "modal": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" detail-modal \")]"
+    },
+    "modal_group": {
+      "by": "XPATH",
+      "value": ".//*[contains(concat(\" \", normalize-space(@class), \" \"), \" detail-group \")]"
+    },
+    "modal_close": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" modal-close \")]"
+    },
+    "next_page": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" pagination \")]//button[@aria-label=\"Next page\"]"
+    },
+    "page_indicator": {
+      "by": "XPATH",
+      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" pagination \")]//span"
+    },
+    "modal_heading": {
+      "by": "XPATH",
+      "value": ".//h3"
+    },
+    "modal_fields": {
+      "by": "XPATH",
+      "value": ".//dl/div"
+    },
+    "field_label": {
+      "by": "XPATH",
+      "value": ".//dt"
+    },
+    "field_value": {
+      "by": "XPATH",
+      "value": ".//dd"
+    },
+    "body": {
+      "by": "XPATH",
+      "value": "//body"
+    }
+  },
+  "field_map": {
+    "personal details": {
+      "first name": [
+        "personal_details",
+        "first_name"
+      ],
+      "last name": [
+        "personal_details",
+        "last_name"
+      ],
+      "date of birth": [
+        "personal_details",
+        "date_of_birth"
+      ],
+      "gender": [
+        "personal_details",
+        "gender"
+      ],
+      "nationality": [
+        "personal_details",
+        "nationality"
+      ]
+    },
+    "contact information": {
+      "email": [
+        "contact_information",
+        "email"
+      ],
+      "phone": [
+        "contact_information",
+        "phone"
+      ],
+      "street address": [
+        "contact_information",
+        "street_address"
+      ],
+      "city": [
+        "contact_information",
+        "city"
+      ],
+      "postal code": [
+        "contact_information",
+        "postal_code"
+      ],
+      "country": [
+        "contact_information",
+        "country"
+      ]
+    },
+    "emergency contact": {
+      "name": [
+        "emergency_contact",
+        "name"
+      ],
+      "relationship": [
+        "emergency_contact",
+        "relationship"
+      ],
+      "phone": [
+        "emergency_contact",
+        "phone"
+      ]
+    },
+    "current position": {
+      "job title": [
+        "current_position",
+        "job_title"
+      ],
+      "department": [
+        "current_position",
+        "department"
+      ],
+      "employer / organization": [
+        "current_position",
+        "employer_organization"
+      ],
+      "work email": [
+        "current_position",
+        "work_email"
+      ],
+      "start date": [
+        "current_position",
+        "start_date"
+      ]
+    },
+    "education": {
+      "highest degree": [
+        "education",
+        "highest_degree"
+      ],
+      "field of study": [
+        "education",
+        "field_of_study"
+      ],
+      "institution": [
+        "education",
+        "institution"
+      ],
+      "year completed": [
+        "education",
+        "year_completed"
+      ]
+    },
+    "additional information": {
+      "skills / experience": [
+        null,
+        "skills_experience"
+      ],
+      "notes": [
+        null,
+        "notes"
+      ],
+      "record date": [
+        null,
+        "date"
+      ]
+    }
+  }
+}

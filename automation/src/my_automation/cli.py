@@ -5,8 +5,9 @@ from my_automation.tasks.fill_staff_template import main as generate_staff_pdfs
 from my_automation.tasks.tacoma_staff_scraper import main as scrape_staff
 from my_automation.tasks.fill_lorraine_template import main as generate_lorraine_pdfs
 from my_automation.tasks.univ_lorraine_members_scraper import main as scrape_lorraine_members
-from my_automation.tasks.generate_profiles import main as generate_profiles
+from my_automation.tasks.scrape_profiles import main as generate_profiles
 from my_automation.tasks.fill_profile_template import main as fill_profile_template
+# from my_automation.tasks.generate_profiles import main as generate_profiles_rand
 
 def main():
     workflows = {"1": ("Hockey teams", scrape_teams, generate_pdfs), "2": ("Tacoma staff", scrape_staff, generate_staff_pdfs), "3": ("Univ Lorraine", scrape_lorraine_members, generate_lorraine_pdfs), "4": ("Generate profiles", generate_profiles, fill_profile_template)}
