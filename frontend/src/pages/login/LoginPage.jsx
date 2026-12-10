@@ -2,10 +2,11 @@ import { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faArrowRight, faCircle, faCircleExclamation, faLock } from "@fortawesome/free-solid-svg-icons";
 import "./LoginPage.css";
+import ThemeToggle from "../../ThemeToggle.jsx";
 
 const CREDENTIALS = { username: "admin", password: "admin123" };
 
-export default function LoginPage({ onLogin }) {
+export default function LoginPage({ onLogin, theme, onToggleTheme }) {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
   const [error, setError] = useState("");
@@ -40,6 +41,7 @@ export default function LoginPage({ onLogin }) {
         <div className="aside-orb orb-one" /><div className="aside-orb orb-two" />
       </section>
       <section className="login-main">
+        <ThemeToggle theme={theme} onToggle={onToggleTheme} />
         <div className="login-card-wrap">
           <div className="mobile-brand"><span className="brand-mark">P</span><span>People<span className="brand-muted">Ledger</span></span></div>
           <div className="login-heading"><span className="eyebrow">WELCOME BACK</span><h2>Sign in to your account</h2><p>Enter your details to continue to your workspace.</p></div>

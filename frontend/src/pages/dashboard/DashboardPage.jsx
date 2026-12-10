@@ -2,6 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faAddressBook, faArrowUpRightFromSquare, faChevronLeft, faChevronRight, faCircleExclamation, faFolderOpen, faMagnifyingGlass, faRightFromBracket, faSort, faSortDown, faSortUp, faXmark } from "@fortawesome/free-solid-svg-icons";
 import "./DashboardPage.css";
+import ThemeToggle from "../../ThemeToggle.jsx";
 
 const PAGE_SIZE = 10;
 const COLUMNS = [
@@ -40,7 +41,7 @@ const LABELS = {
   skills_experience: "Skills / experience", notes: "Notes", date: "Record date",
 };
 const valueAt = (record, path) => path.split(".").reduce((value, key) => value?.[key], record) ?? "";
-export default function DashboardPage({ onLogout }) {
+export default function DashboardPage({ onLogout, theme, onToggleTheme }) {
   const [profiles, setProfiles] = useState([]);
   const [loading, setLoading] = useState(true);
   const [loadError, setLoadError] = useState("");
@@ -77,7 +78,7 @@ export default function DashboardPage({ onLogout }) {
     <div className="dashboard-shell">
       <header className="dashboard-topbar">
         <a className="brand" href="/dashboard"><span className="brand-mark">P</span><span>People<span className="brand-muted">Ledger</span></span></a>
-        <div className="topbar-right"><span className="user-chip"><span className="user-avatar">A</span><span>Administrator</span></span><button className="logout-button" onClick={onLogout}><FontAwesomeIcon icon={faRightFromBracket} aria-hidden="true" /> Log out</button></div>
+        <div className="topbar-right"><ThemeToggle theme={theme} onToggle={onToggleTheme} /><span className="user-chip"><span className="user-avatar">A</span><span>Administrator</span></span><button className="logout-button" onClick={onLogout}><FontAwesomeIcon icon={faRightFromBracket} aria-hidden="true" /> Log out</button></div>
       </header>
       <main className="dashboard-content">
         <div className="dashboard-heading">

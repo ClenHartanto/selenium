@@ -2,3 +2,28 @@
 
 @media(max-width:900px){.dashboard-content{width:calc(100% - 36px)}.table-scroll{max-height:calc(100vh - 290px)}}
 @media(max-width:640px){.dashboard-topbar{height:60px;padding:0 17px}.topbar-right{gap:10px}.user-chip>span:last-child{display:none}.dashboard-content{width:calc(100% - 28px);padding-top:30px}.dashboard-heading{align-items:flex-start}.dashboard-heading h1{font-size:27px}.dashboard-heading p{max-width:230px;font-size:11px;line-height:1.5}.stat-card{gap:8px;padding:9px}.stat-icon{width:28px;height:28px}.stat-card strong{font-size:15px}.stat-card small{font-size:9px}.panel-toolbar{align-items:flex-start;flex-direction:column;padding:15px}.search-box{width:100%}.table-scroll{max-height:calc(100vh - 315px);min-height:170px}.table-footer{padding:0 13px}.detail-modal{padding:23px 20px 32px}.detail-group dl{grid-template-columns:1fr 1fr}.data-caption{font-size:9px}}
+
+:root[data-theme="dark"] .dashboard-shell{background:#111714;color:#e4ebe6}
+:root[data-theme="dark"] .dashboard-topbar,:root[data-theme="dark"] .stat-card,:root[data-theme="dark"] .profiles-panel,:root[data-theme="dark"] .detail-modal{border-color:#303d35;background:#19221d;color:#e4ebe6}
+:root[data-theme="dark"] .dashboard-topbar{border-bottom-color:#303d35}
+:root[data-theme="dark"] .dashboard-heading h1,:root[data-theme="dark"] .panel-toolbar h2,:root[data-theme="dark"] .modal-header h2{color:#e4ebe6}
+:root[data-theme="dark"] .dashboard-heading p,:root[data-theme="dark"] .panel-toolbar p,:root[data-theme="dark"] .user-chip,:root[data-theme="dark"] .table-footer,:root[data-theme="dark"] .pagination span,:root[data-theme="dark"] .data-caption{color:#9eada3}
+:root[data-theme="dark"] .user-avatar,:root[data-theme="dark"] .stat-icon,:root[data-theme="dark"] .state-symbol{background:#293a30;color:#a8cbb3}
+:root[data-theme="dark"] .logout-button,:root[data-theme="dark"] .detail-button,:root[data-theme="dark"] .pagination button,:root[data-theme="dark"] .modal-close{border-color:#3b4a40;background:#202b24;color:#c4d1c8}
+:root[data-theme="dark"] .logout-button:hover,:root[data-theme="dark"] .detail-button:hover,:root[data-theme="dark"] .pagination button:hover:not(:disabled){border-color:#63806e;background:#29372e}
+:root[data-theme="dark"] .search-box{border-color:#3b4a40;color:#a2b2a7}
+:root[data-theme="dark"] .search-box input{color:#e4ebe6}
+:root[data-theme="dark"] .search-box input::placeholder{color:#829188}
+:root[data-theme="dark"] .table-scroll th{border-bottom-color:#354239;background:#202a24;color:#b7c4bb}
+:root[data-theme="dark"] .table-scroll td{border-bottom-color:#29352d;color:#c0ccc3}
+:root[data-theme="dark"] .table-scroll tbody tr:hover{background:#202b24}
+:root[data-theme="dark"] .row-number-heading,:root[data-theme="dark"] .row-number{color:#829188!important}
+:root[data-theme="dark"] .sort-button:hover,:root[data-theme="dark"] .email-cell,:root[data-theme="dark"] .text-button{color:#91c5a1!important}
+:root[data-theme="dark"] .pagination strong{color:#dce6df}
+:root[data-theme="dark"] .state-message{color:#aab8af}
+:root[data-theme="dark"] .state-message strong{color:#e0e8e2}
+:root[data-theme="dark"] .state-message p,:root[data-theme="dark"] .detail-group dt{color:#9eada3}
+:root[data-theme="dark"] .modal-header,:root[data-theme="dark"] .detail-group{border-color:#303d35}
+:root[data-theme="dark"] .detail-group h3{color:#9ac6a7}
+:root[data-theme="dark"] .detail-group dd{color:#d5dfd8}
+:root[data-theme="dark"] .modal-backdrop{background:#050a08d9}

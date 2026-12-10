@@ -1,3 +1,19 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
 :root{font-family:"DM Sans",sans-serif;color:#202d28;background:#f7f8f6;font-synthesis:none;text-rendering:optimizeLegibility;font-optical-sizing:auto;font-weight:400}*{box-sizing:border-box}body{margin:0;min-width:320px;min-height:100vh}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #8cbda4;outline-offset:3px}.brand{display:flex;align-items:center;gap:10px;color:#23332c;font-size:16px;font-weight:700;letter-spacing:-.045em;text-decoration:none}.brand-mark{display:grid;place-items:center;width:31px;height:31px;border-radius:10px 10px 10px 3px;background:#285b47;color:white;font:800 15px Manrope,sans-serif}.brand-muted{margin-left:3px;color:#819087;font-weight:500}.eyebrow{display:block;color:#6e927d;font:500 10px "DM Mono",monospace;letter-spacing:.15em}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
+
+.theme-toggle{display:inline-flex;align-items:center;gap:7px;padding:8px 10px;border:1px solid #e0e5e0;border-radius:6px;background:#fff;color:#536159;font-size:11px;white-space:nowrap;transition:background .15s,border-color .15s,color .15s}.theme-toggle:hover{border-color:#b7c9bc;background:#f8faf8}.theme-toggle svg{font-size:13px}
+:root[data-theme="dark"]{color-scheme:dark;color:#e4ebe6;background:#111714}
+:root[data-theme="dark"] body{background:#111714;color:#e4ebe6}
+:root[data-theme="dark"] .brand:not(.brand-light-on-dark){color:#e4ebe6}
+:root[data-theme="dark"] .brand-muted{color:#91a298}
+:root[data-theme="dark"] .theme-toggle{border-color:#39463e;background:#202a24;color:#d5dfd8}
+:root[data-theme="dark"] .theme-toggle:hover{border-color:#63806e;background:#29372e}
+:root[data-theme="dark"] .login-main{background:#111714}
+:root[data-theme="dark"] .login-heading h2{color:#e4ebe6}
+:root[data-theme="dark"] .login-heading p{color:#aab8af}
+:root[data-theme="dark"] .login-form label{color:#d0dad3}
+:root[data-theme="dark"] .login-form input{border-color:#3a4840;background:#1b241f;color:#e4ebe6}
+:root[data-theme="dark"] .login-form input::placeholder{color:#829188}
+:root[data-theme="dark"] .mobile-brand{color:#e4ebe6}
+@media(max-width:640px){.topbar-right .theme-toggle{padding:8px}.topbar-right .theme-toggle span{display:none}.login-main>.theme-toggle{position:absolute;top:18px;right:18px}.login-main{position:relative}}
