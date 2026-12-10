@@ -202,8 +202,8 @@ def main():
 
             page_canvas.save()
             overlay_buffer.seek(0)
-            template_page.merge_page(PdfReader(overlay_buffer).pages[0])
             writer.add_page(template_page)
+            writer.pages[-1].merge_page(PdfReader(overlay_buffer).pages[0])
 
         name_parts = [
             str(get_value(profile, path))
