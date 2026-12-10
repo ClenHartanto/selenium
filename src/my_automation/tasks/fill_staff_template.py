@@ -1,4 +1,4 @@
-﻿"""Create one filled staff-directory PDF per person."""
+"""Create one filled staff-directory PDF per person."""
 from io import BytesIO
 from pathlib import Path
 import json
@@ -11,7 +11,7 @@ from reportlab.lib.styles import ParagraphStyle
 from reportlab.pdfgen import canvas
 from reportlab.platypus import Paragraph
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = PROJECT_ROOT / "config" / "staff_pdf_config.json"
 
 

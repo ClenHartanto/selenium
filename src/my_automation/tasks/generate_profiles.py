@@ -1,10 +1,10 @@
-﻿from datetime import date, timedelta
+from datetime import date, timedelta
 import json
 from pathlib import Path
 import random
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
-OUTPUT_PATH = PROJECT_ROOT / "output" / "json" / "synthetic_profiles.json"
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
+OUTPUT_PATH = PROJECT_ROOT / "data" / "output" / "json" / "synthetic_profiles.json"
 
 FIRST_NAMES = ["Alex", "Avery", "Blake", "Casey", "Drew", "Elliot", "Emery", "Finley", "Harper", "Jamie", "Jordan", "Kai", "Logan", "Morgan", "Parker", "Quinn", "Reese", "Riley", "Robin", "Sam", "Skyler", "Taylor", "Terry", "Cameron", "Dakota"]
 LAST_NAMES = ["Adams", "Baker", "Brooks", "Campbell", "Carter", "Chen", "Collins", "Diaz", "Edwards", "Foster", "Garcia", "Green", "Hall", "Hughes", "Johnson", "Kim", "Lewis", "Martin", "Miller", "Nelson", "Patel", "Reed", "Smith", "Turner", "Wilson"]

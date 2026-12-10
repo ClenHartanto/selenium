@@ -1,4 +1,4 @@
-﻿"""Fill profile forms using label and underline bounds detected from the PDF template."""
+"""Fill profile forms using label and underline bounds detected from the PDF template."""
 from io import BytesIO
 from pathlib import Path
 import json
@@ -13,7 +13,7 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
 
-PROJECT_ROOT = Path(__file__).resolve().parents[2]
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = PROJECT_ROOT / "config" / "profile_pdf_config.json"
 
 

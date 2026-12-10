@@ -1,4 +1,4 @@
-﻿"""Create one PDF per team-season using config/pdf_config.json."""
+"""Create one PDF per team-season using config/pdf_config.json."""
 from datetime import date
 from io import BytesIO
 from pathlib import Path
@@ -9,7 +9,7 @@ from pypdf import PdfReader, PdfWriter
 from reportlab.lib.colors import HexColor
 from reportlab.pdfgen import canvas
 
-PROJECT_ROOT = Path(__file__).resolve().parents[1]
+PROJECT_ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = PROJECT_ROOT / "config" / "pdf_config.json"
 
 

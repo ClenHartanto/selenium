@@ -20,7 +20,7 @@
     "goals_against",
     "plus_minus"
   ],
-  "output_json": "output/json/hockey_teams_first_25.json",
+  "output_json": "data/output/json/hockey_teams_first_25.json",
   "browser_arguments": ["--headless=new"],
   "json_indent": 2,
   "json_ensure_ascii": false

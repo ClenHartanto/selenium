@@ -1,27 +1,18 @@
-﻿# Selenium Train Project 
+# Hockey Scraper
+
+Selenium workflows for hockey teams, Tacoma staff, University of Lorraine members, and synthetic profiles. The workflows scrape or generate JSON, then create PDFs from configured templates.
+
+## Setup
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+python -m pip install -e .
+Copy-Item .env.example .env
+```
 
 ## Run
 
-From PowerShell, execute:
+Run `python -m my_automation.cli` or `hockey-scraper` to choose a workflow. On Windows, `run.bat` is also available. Chrome must be installed for Selenium scraping.
 
-    .\run.bat
-
-The runner installs requirements and starts main.py. Hockey scraping settings are in config\web_config.json; hockey PDF settings are in config\pdf_config.json. Tacoma staff scraping settings are in config\web_staff_config.json. Outputs are written under output\json and output\pdf. The source form is in template\team_stats_form_template.pdf.
-
-To generate staff directory forms from the Tacoma JSON, run: python src\fill_staff_template.py. The individual PDFs are written to output\pdf\tacoma_staff.
-
-
-Staff PDF paths, layout, and styling are configured in config\staff_pdf_config.json.
-
-
-University of Lorraine scraper settings are in config\lorraine_config.json.
-
-
-To create one simple form per Lorraine member, run: python src\fill_lorraine_template.py. PDFs are written to output\pdf\lorraine_members.
-
-
-Lorraine member PDF paths, layout, and naming are configured in config\lorraine_pdf_config.json.
-
-
-Profile PDF paths, field mappings, layout detection, styling, and naming are configured in config\profile_pdf_config.json.
-
+Workflow modules are under `src/my_automation/tasks/`. Scraping and PDF options are in the JSON files under `config/`; shared paths are in `config/settings.yaml`. Templates are in `template/`. Generated files go under `data/output/`.

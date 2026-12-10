@@ -1,7 +1,7 @@
 {
-  "data_json": "output/json/tacoma_staff_first_25.json",
+  "data_json": "data/output/json/tacoma_staff_first_25.json",
   "template_pdf": "template/staff_directory_form.pdf",
-  "output_dir": "output/pdf/tacoma_staff",
+  "output_dir": "data/output/pdf/tacoma_staff",
   "input_encoding": "utf-8",
   "expected_minimum_records": 1,
   "filename": {

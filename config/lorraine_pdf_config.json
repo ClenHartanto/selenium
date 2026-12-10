@@ -1,7 +1,7 @@
 {
-  "data_json": "output/json/univ_lorraine_members_first_25.json",
+  "data_json": "data/output/json/univ_lorraine_members_first_25.json",
   "template_pdf": "template/simple_form.pdf",
-  "output_dir": "output/pdf/lorraine_members",
+  "output_dir": "data/output/pdf/lorraine_members",
   "input_encoding": "utf-8",
   "minimum_records": 1,
   "missing_value": "N/A",

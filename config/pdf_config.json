@@ -1,7 +1,7 @@
 {
   "template_pdf": "template/team_stats_form_template.pdf",
-  "data_json": "output/json/hockey_teams_first_25.json",
-  "output_dir": "output/pdf/hockey_teams",
+  "data_json": "data/output/json/hockey_teams_first_25.json",
+  "output_dir": "data/output/pdf/hockey_teams",
   "expected_records": 25,
   "filename": {
     "invalid_characters_pattern": "[^A-Za-z0-9._-]+",

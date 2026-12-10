@@ -11,7 +11,7 @@
     "cells": "./td"
   },
   "fields": ["name", "title", "email", "department", "phone", "location"],
-  "output_json": "output/json/tacoma_staff_first_25.json",
+  "output_json": "data/output/json/tacoma_staff_first_25.json",
   "json_indent": 2,
   "json_ensure_ascii": false,
   "json_trailing_newline": true

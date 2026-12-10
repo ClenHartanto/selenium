@@ -1,4 +1,7 @@
-output/
 __pycache__/
 *.py[cod]
-src/__init__.py
+.venv/
+.env
+logs/
+data/input/
+data/output/

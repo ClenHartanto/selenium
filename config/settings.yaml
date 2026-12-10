@@ -1,0 +1,6 @@
+# Shared paths; workflow-specific settings remain in the JSON files.
+paths:
+  input: data/input
+  output: data/output
+  archive: data/archive
+  logs: logs

@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hockey-scraper"
+version = "0.1.0"
+description = "Selenium scraping and PDF generation workflows"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["selenium>=4.20", "pypdf>=4.2", "reportlab>=4.0", "python-dotenv>=1.0", "PyYAML>=6.0"]
+
+[project.scripts]
+hockey-scraper = "my_automation.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
