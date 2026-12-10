@@ -18,7 +18,7 @@ if errorlevel 1 goto failed
 "%PYTHON%" -m pip install pyinstaller
 if errorlevel 1 goto failed
 
-"%PYTHON%" -m PyInstaller --noconfirm --clean --onedir --console --name HockeyScraper --paths src --collect-all selenium --add-data "config:config" --add-data "template:template" --distpath "%DIST%" --workpath "%AUTOMATION%\build\work" --specpath "%AUTOMATION%\build\spec" src\my_automation\cli.py
+"%PYTHON%" -m PyInstaller --noconfirm --clean --onedir --console --name HockeyScraper --paths src --collect-all selenium --add-data "%AUTOMATION%\config:config" --add-data "%AUTOMATION%\template:template" --distpath "%DIST%" --workpath "%AUTOMATION%\build\work" --specpath "%AUTOMATION%\build\spec" src\my_automation\cli.py
 if errorlevel 1 goto failed
 
 xcopy "%AUTOMATION%\config" "%DIST%\HockeyScraper\config\" /E /I /Y >nul
@@ -40,3 +40,4 @@ echo.
 echo Build failed with exit code %BUILD_ERROR%.
 pause
 exit /b %BUILD_ERROR%
+
