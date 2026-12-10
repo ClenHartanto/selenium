@@ -1,5 +1,10 @@
 ﻿# Hockey Automation Workspace
 
+### Important/ How To
+run **build_automation.bat**: build ***ONLY*** automation project. you still need to run frontend manually if you want to run option 4
+
+run **run.bat**: to run frontend project and automation project locally at the same time
+
 This repository contains two separate projects:
 
 - [`automation/`](automation/README.md): Python Selenium scraping and PDF generation workflows.
