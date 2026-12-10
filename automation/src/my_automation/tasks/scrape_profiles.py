@@ -326,7 +326,7 @@ def scrape(args):
 
 
 def main(argv=None):
-    setup_logging()
+    setup_logging(PROJECT_ROOT / "logs" / "scrape_profiles.log")
     args = parse_args(argv)
     return scrape(args)
 

@@ -1,8 +1,8 @@
 """Fill profile forms using label and underline bounds detected from the PDF template."""
 from io import BytesIO
+import logging
 from pathlib import Path
 import json
-import re
 from xml.sax.saxutils import escape
 
 from pypdf import PdfReader, PdfWriter
@@ -13,8 +13,11 @@ from reportlab.pdfgen import canvas
 from reportlab.lib.styles import ParagraphStyle
 from reportlab.platypus import Paragraph
 
+from my_automation.logger import setup_logging
+
 PROJECT_ROOT = Path(__file__).resolve().parents[3]
 CONFIG_PATH = PROJECT_ROOT / "config" / "profile_pdf_config.json"
+LOGGER = logging.getLogger(__name__)
 
 
 def load_config():
@@ -144,6 +147,7 @@ def draw_gender_mark(page_canvas, labels, profile, config):
 
 
 def main():
+    setup_logging(PROJECT_ROOT / "logs" / "fill_profile_template.log")
     config = load_config()
     data_path = PROJECT_ROOT / config["data_json"]
     template_path = PROJECT_ROOT / config["template_pdf"]
@@ -175,6 +179,7 @@ def main():
         textColor=HexColor(text_config["color"]),
     )
 
+    created_count = 0
     for index, profile in enumerate(profiles, start=filename_config["index_start"]):
         writer = PdfWriter()
         for page_index, page_config in enumerate(config["pages"]):
@@ -205,19 +210,20 @@ def main():
             for path in filename_config["name_paths"]
         ]
         full_name = filename_config["name_separator"].join(name_parts)
-        safe_name = re.sub(
-            filename_config["invalid_characters_pattern"],
-            filename_config["replacement"],
-            full_name,
-        ).strip(filename_config["strip_characters"]) or filename_config["fallback_name"]
+        name = full_name or filename_config["fallback_name"]
         index_text = str(index).zfill(filename_config["index_width"])
-        output_name = filename_config["pattern"].format(index=index_text, name=safe_name)
+        output_name = filename_config["pattern"].format(index=index_text, name=name)
         output_path = output_dir / output_name
-        with output_path.open("wb") as destination:
-            writer.write(destination)
-        print(f"Created profile {index_text}")
+        try:
+            with output_path.open("wb") as destination:
+                writer.write(destination)
+        except OSError:
+            LOGGER.exception("Could not create PDF for profile %r at %s", name, output_path)
+            continue
+        created_count += 1
+        LOGGER.info("Created profile %s", index_text)
 
-    print(f"Created {len(profiles)} profile PDFs in {output_dir}")
+    LOGGER.info("Created %d of %d profile PDFs in %s", created_count, len(profiles), output_dir)
 
 
 if __name__ == "__main__":

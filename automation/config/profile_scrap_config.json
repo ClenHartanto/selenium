@@ -1,6 +1,6 @@
 {
   "url": "http://localhost:5173/",
-  "output": "data/output/scraped_profiles.json",
+  "output": "data/output/json/scraped_profiles.json",
   "timeout": 10,
   "max_pages": 100,
   "retries": 2,
