@@ -1,18 +1,19 @@
-# Hockey Scraper
+﻿# Hockey Automation Workspace
 
-Selenium workflows for hockey teams, Tacoma staff, University of Lorraine members, and synthetic profiles. The workflows scrape or generate JSON, then create PDFs from configured templates.
+This repository contains two separate projects:
 
-## Setup
+- [`automation/`](automation/README.md): Python Selenium scraping and PDF generation workflows.
+- [`frontend/`](frontend/README.md): React + Vite Profiles Dashboard, currently independent of the automation project.
 
-```powershell
-python -m venv .venv
-.venv\Scripts\Activate.ps1
-python -m pip install -e .
-Copy-Item .env.example .env
+## Frontend
+
+```sh
+cd frontend
+npm install
+npm run dev
 ```
 
-## Run
+## Automation
 
-Run `python -m my_automation.cli` or `hockey-scraper` to choose a workflow. On Windows, `run.bat` is also available. Chrome must be installed for Selenium scraping.
+See [automation setup and workflow instructions](automation/README.md).
 
-Workflow modules are under `src/my_automation/tasks/`. Scraping and PDF options are in the JSON files under `config/`; shared paths are in `config/settings.yaml`. Templates are in `template/`. Generated files go under `data/output/`.

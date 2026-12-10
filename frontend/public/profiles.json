@@ -1,0 +1,952 @@
+[
+  {
+    "personal_details": {
+      "first_name": "Alex",
+      "last_name": "Collins",
+      "date_of_birth": "1969-02-21",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "alex.collins.01@example.invalid",
+      "phone": "+1-202-555-0101",
+      "street_address": "101 Example Street",
+      "city": "Madison",
+      "postal_code": "00001",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Harper Hall",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0126"
+    },
+    "current_position": {
+      "job_title": "Project Coordinator",
+      "department": "Administration",
+      "employer_organization": "Example Organization",
+      "work_email": "alex.collins.01.work@example.invalid",
+      "start_date": "2024-03-20"
+    },
+    "education": {
+      "highest_degree": "Bachelor's degree",
+      "field_of_study": "Public Health",
+      "institution": "North Valley College",
+      "year_completed": "1994"
+    },
+    "skills_experience": "Technical support, troubleshooting, and training",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Avery",
+      "last_name": "Smith",
+      "date_of_birth": "1997-03-02",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "avery.smith.02@example.invalid",
+      "phone": "+1-202-555-0102",
+      "street_address": "102 Example Street",
+      "city": "Fairview",
+      "postal_code": "00002",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Skyler Carter",
+      "relationship": "Sibling",
+      "phone": "+1-202-555-0127"
+    },
+    "current_position": {
+      "job_title": "Program Manager",
+      "department": "Community Programs",
+      "employer_organization": "Example Organization",
+      "work_email": "avery.smith.02.work@example.invalid",
+      "start_date": "2024-07-08"
+    },
+    "education": {
+      "highest_degree": "Bachelor's degree",
+      "field_of_study": "Information Systems",
+      "institution": "Example State University",
+      "year_completed": "2017"
+    },
+    "skills_experience": "Technical support, troubleshooting, and training",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Blake",
+      "last_name": "Johnson",
+      "date_of_birth": "1976-09-06",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "blake.johnson.03@example.invalid",
+      "phone": "+1-202-555-0103",
+      "street_address": "103 Example Street",
+      "city": "Springfield",
+      "postal_code": "00003",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Elliot Brooks",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0128"
+    },
+    "current_position": {
+      "job_title": "Research Analyst",
+      "department": "Administration",
+      "employer_organization": "Example Organization",
+      "work_email": "blake.johnson.03.work@example.invalid",
+      "start_date": "2021-07-10"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Biology",
+      "institution": "North Valley College",
+      "year_completed": "2011"
+    },
+    "skills_experience": "Project coordination and stakeholder communication",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Casey",
+      "last_name": "Kim",
+      "date_of_birth": "2000-11-07",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "casey.kim.04@example.invalid",
+      "phone": "+1-202-555-0104",
+      "street_address": "104 Example Street",
+      "city": "Fairview",
+      "postal_code": "00004",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Dakota Collins",
+      "relationship": "Sibling",
+      "phone": "+1-202-555-0129"
+    },
+    "current_position": {
+      "job_title": "Project Coordinator",
+      "department": "Administration",
+      "employer_organization": "Example Organization",
+      "work_email": "casey.kim.04.work@example.invalid",
+      "start_date": "2024-12-19"
+    },
+    "education": {
+      "highest_degree": "Bachelor's degree",
+      "field_of_study": "Public Health",
+      "institution": "Lakeside Institute",
+      "year_completed": "2024"
+    },
+    "skills_experience": "Project coordination and stakeholder communication",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Drew",
+      "last_name": "Foster",
+      "date_of_birth": "1987-11-16",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "drew.foster.05@example.invalid",
+      "phone": "+1-202-555-0105",
+      "street_address": "105 Example Street",
+      "city": "Madison",
+      "postal_code": "00005",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Reese Johnson",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0130"
+    },
+    "current_position": {
+      "job_title": "Program Manager",
+      "department": "Community Programs",
+      "employer_organization": "Example Organization",
+      "work_email": "drew.foster.05.work@example.invalid",
+      "start_date": "2025-01-11"
+    },
+    "education": {
+      "highest_degree": "Associate degree",
+      "field_of_study": "Biology",
+      "institution": "North Valley College",
+      "year_completed": "2015"
+    },
+    "skills_experience": "Data analysis, reporting, and documentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Elliot",
+      "last_name": "Carter",
+      "date_of_birth": "1996-05-24",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "elliot.carter.06@example.invalid",
+      "phone": "+1-202-555-0106",
+      "street_address": "106 Example Street",
+      "city": "Riverton",
+      "postal_code": "00006",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Casey Patel",
+      "relationship": "Sibling",
+      "phone": "+1-202-555-0131"
+    },
+    "current_position": {
+      "job_title": "Program Manager",
+      "department": "Information Technology",
+      "employer_organization": "Example Organization",
+      "work_email": "elliot.carter.06.work@example.invalid",
+      "start_date": "2025-01-09"
+    },
+    "education": {
+      "highest_degree": "Associate degree",
+      "field_of_study": "Computer Science",
+      "institution": "Central Technical University",
+      "year_completed": "2021"
+    },
+    "skills_experience": "Data analysis, reporting, and documentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Emery",
+      "last_name": "Turner",
+      "date_of_birth": "1991-01-18",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "emery.turner.07@example.invalid",
+      "phone": "+1-202-555-0107",
+      "street_address": "107 Example Street",
+      "city": "Riverton",
+      "postal_code": "00007",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Alex Hall",
+      "relationship": "Sibling",
+      "phone": "+1-202-555-0132"
+    },
+    "current_position": {
+      "job_title": "Research Analyst",
+      "department": "Research",
+      "employer_organization": "Example Organization",
+      "work_email": "emery.turner.07.work@example.invalid",
+      "start_date": "2020-02-03"
+    },
+    "education": {
+      "highest_degree": "Bachelor's degree",
+      "field_of_study": "Information Systems",
+      "institution": "Central Technical University",
+      "year_completed": "2012"
+    },
+    "skills_experience": "Project coordination and stakeholder communication",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Finley",
+      "last_name": "Adams",
+      "date_of_birth": "1984-02-12",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "finley.adams.08@example.invalid",
+      "phone": "+1-202-555-0108",
+      "street_address": "108 Example Street",
+      "city": "Fairview",
+      "postal_code": "00008",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Parker Diaz",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0133"
+    },
+    "current_position": {
+      "job_title": "Research Analyst",
+      "department": "Research",
+      "employer_organization": "Example Organization",
+      "work_email": "finley.adams.08.work@example.invalid",
+      "start_date": "2021-11-13"
+    },
+    "education": {
+      "highest_degree": "Associate degree",
+      "field_of_study": "Business Administration",
+      "institution": "North Valley College",
+      "year_completed": "2024"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Harper",
+      "last_name": "Smith",
+      "date_of_birth": "2002-11-10",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "harper.smith.09@example.invalid",
+      "phone": "+1-202-555-0109",
+      "street_address": "109 Example Street",
+      "city": "Riverton",
+      "postal_code": "00009",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Sam Collins",
+      "relationship": "Partner",
+      "phone": "+1-202-555-0134"
+    },
+    "current_position": {
+      "job_title": "Systems Administrator",
+      "department": "Research",
+      "employer_organization": "Example Organization",
+      "work_email": "harper.smith.09.work@example.invalid",
+      "start_date": "2020-05-12"
+    },
+    "education": {
+      "highest_degree": "Associate degree",
+      "field_of_study": "Computer Science",
+      "institution": "Lakeside Institute",
+      "year_completed": "2025"
+    },
+    "skills_experience": "Technical support, troubleshooting, and training",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Jamie",
+      "last_name": "Martin",
+      "date_of_birth": "2002-06-11",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "jamie.martin.10@example.invalid",
+      "phone": "+1-202-555-0110",
+      "street_address": "110 Example Street",
+      "city": "Madison",
+      "postal_code": "00010",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Skyler Green",
+      "relationship": "Sibling",
+      "phone": "+1-202-555-0135"
+    },
+    "current_position": {
+      "job_title": "Data Specialist",
+      "department": "Information Technology",
+      "employer_organization": "Example Organization",
+      "work_email": "jamie.martin.10.work@example.invalid",
+      "start_date": "2025-11-14"
+    },
+    "education": {
+      "highest_degree": "Master's degree",
+      "field_of_study": "Computer Science",
+      "institution": "Central Technical University",
+      "year_completed": "2025"
+    },
+    "skills_experience": "Technical support, troubleshooting, and training",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Jordan",
+      "last_name": "Johnson",
+      "date_of_birth": "2000-11-14",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "jordan.johnson.11@example.invalid",
+      "phone": "+1-202-555-0111",
+      "street_address": "111 Example Street",
+      "city": "Fairview",
+      "postal_code": "00011",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Robin Campbell",
+      "relationship": "Parent",
+      "phone": "+1-202-555-0136"
+    },
+    "current_position": {
+      "job_title": "Data Specialist",
+      "department": "Operations",
+      "employer_organization": "Example Organization",
+      "work_email": "jordan.johnson.11.work@example.invalid",
+      "start_date": "2021-06-02"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Public Health",
+      "institution": "Central Technical University",
+      "year_completed": "2022"
+    },
+    "skills_experience": "Data analysis, reporting, and documentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Kai",
+      "last_name": "Kim",
+      "date_of_birth": "1985-12-05",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "kai.kim.12@example.invalid",
+      "phone": "+1-202-555-0112",
+      "street_address": "112 Example Street",
+      "city": "Springfield",
+      "postal_code": "00012",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Skyler Patel",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0137"
+    },
+    "current_position": {
+      "job_title": "Data Specialist",
+      "department": "Operations",
+      "employer_organization": "Example Organization",
+      "work_email": "kai.kim.12.work@example.invalid",
+      "start_date": "2023-11-07"
+    },
+    "education": {
+      "highest_degree": "Master's degree",
+      "field_of_study": "Business Administration",
+      "institution": "Example State University",
+      "year_completed": "2022"
+    },
+    "skills_experience": "Technical support, troubleshooting, and training",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Logan",
+      "last_name": "Green",
+      "date_of_birth": "1975-12-20",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "logan.green.13@example.invalid",
+      "phone": "+1-202-555-0113",
+      "street_address": "113 Example Street",
+      "city": "Riverton",
+      "postal_code": "00013",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Blake Carter",
+      "relationship": "Parent",
+      "phone": "+1-202-555-0138"
+    },
+    "current_position": {
+      "job_title": "Data Specialist",
+      "department": "Operations",
+      "employer_organization": "Example Organization",
+      "work_email": "logan.green.13.work@example.invalid",
+      "start_date": "2026-03-11"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Biology",
+      "institution": "Lakeside Institute",
+      "year_completed": "2007"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Morgan",
+      "last_name": "Campbell",
+      "date_of_birth": "1970-11-26",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "morgan.campbell.14@example.invalid",
+      "phone": "+1-202-555-0114",
+      "street_address": "114 Example Street",
+      "city": "Fairview",
+      "postal_code": "00014",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Casey Nelson",
+      "relationship": "Partner",
+      "phone": "+1-202-555-0139"
+    },
+    "current_position": {
+      "job_title": "Systems Administrator",
+      "department": "Information Technology",
+      "employer_organization": "Example Organization",
+      "work_email": "morgan.campbell.14.work@example.invalid",
+      "start_date": "2026-09-24"
+    },
+    "education": {
+      "highest_degree": "Bachelor's degree",
+      "field_of_study": "Computer Science",
+      "institution": "North Valley College",
+      "year_completed": "1993"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Parker",
+      "last_name": "Turner",
+      "date_of_birth": "1988-06-09",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "parker.turner.15@example.invalid",
+      "phone": "+1-202-555-0115",
+      "street_address": "115 Example Street",
+      "city": "Fairview",
+      "postal_code": "00015",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Robin Smith",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0140"
+    },
+    "current_position": {
+      "job_title": "Program Manager",
+      "department": "Administration",
+      "employer_organization": "Example Organization",
+      "work_email": "parker.turner.15.work@example.invalid",
+      "start_date": "2023-11-05"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Business Administration",
+      "institution": "North Valley College",
+      "year_completed": "2015"
+    },
+    "skills_experience": "Technical support, troubleshooting, and training",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Quinn",
+      "last_name": "Lewis",
+      "date_of_birth": "1981-10-26",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "quinn.lewis.16@example.invalid",
+      "phone": "+1-202-555-0116",
+      "street_address": "116 Example Street",
+      "city": "Riverton",
+      "postal_code": "00016",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Riley Brooks",
+      "relationship": "Partner",
+      "phone": "+1-202-555-0141"
+    },
+    "current_position": {
+      "job_title": "Program Manager",
+      "department": "Community Programs",
+      "employer_organization": "Example Organization",
+      "work_email": "quinn.lewis.16.work@example.invalid",
+      "start_date": "2025-05-18"
+    },
+    "education": {
+      "highest_degree": "Master's degree",
+      "field_of_study": "Information Systems",
+      "institution": "Lakeside Institute",
+      "year_completed": "2022"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Reese",
+      "last_name": "Turner",
+      "date_of_birth": "1995-04-15",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "reese.turner.17@example.invalid",
+      "phone": "+1-202-555-0117",
+      "street_address": "117 Example Street",
+      "city": "Madison",
+      "postal_code": "00017",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Parker Diaz",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0142"
+    },
+    "current_position": {
+      "job_title": "Research Analyst",
+      "department": "Operations",
+      "employer_organization": "Example Organization",
+      "work_email": "reese.turner.17.work@example.invalid",
+      "start_date": "2024-10-03"
+    },
+    "education": {
+      "highest_degree": "Associate degree",
+      "field_of_study": "Business Administration",
+      "institution": "North Valley College",
+      "year_completed": "2025"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Riley",
+      "last_name": "Carter",
+      "date_of_birth": "1964-11-02",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "riley.carter.18@example.invalid",
+      "phone": "+1-202-555-0118",
+      "street_address": "118 Example Street",
+      "city": "Springfield",
+      "postal_code": "00018",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Riley Lewis",
+      "relationship": "Parent",
+      "phone": "+1-202-555-0143"
+    },
+    "current_position": {
+      "job_title": "Program Manager",
+      "department": "Operations",
+      "employer_organization": "Example Organization",
+      "work_email": "riley.carter.18.work@example.invalid",
+      "start_date": "2026-12-03"
+    },
+    "education": {
+      "highest_degree": "Master's degree",
+      "field_of_study": "Biology",
+      "institution": "Lakeside Institute",
+      "year_completed": "2008"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Robin",
+      "last_name": "Miller",
+      "date_of_birth": "1996-08-22",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "robin.miller.19@example.invalid",
+      "phone": "+1-202-555-0119",
+      "street_address": "119 Example Street",
+      "city": "Madison",
+      "postal_code": "00019",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Emery Lewis",
+      "relationship": "Sibling",
+      "phone": "+1-202-555-0144"
+    },
+    "current_position": {
+      "job_title": "Systems Administrator",
+      "department": "Administration",
+      "employer_organization": "Example Organization",
+      "work_email": "robin.miller.19.work@example.invalid",
+      "start_date": "2022-03-22"
+    },
+    "education": {
+      "highest_degree": "Master's degree",
+      "field_of_study": "Public Health",
+      "institution": "Example State University",
+      "year_completed": "2020"
+    },
+    "skills_experience": "Data analysis, reporting, and documentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Sam",
+      "last_name": "Brooks",
+      "date_of_birth": "1973-02-27",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "sam.brooks.20@example.invalid",
+      "phone": "+1-202-555-0120",
+      "street_address": "120 Example Street",
+      "city": "Springfield",
+      "postal_code": "00020",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Terry Foster",
+      "relationship": "Partner",
+      "phone": "+1-202-555-0145"
+    },
+    "current_position": {
+      "job_title": "Program Manager",
+      "department": "Operations",
+      "employer_organization": "Example Organization",
+      "work_email": "sam.brooks.20.work@example.invalid",
+      "start_date": "2023-02-08"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Business Administration",
+      "institution": "North Valley College",
+      "year_completed": "2019"
+    },
+    "skills_experience": "Project coordination and stakeholder communication",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Skyler",
+      "last_name": "Collins",
+      "date_of_birth": "1964-05-14",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "skyler.collins.21@example.invalid",
+      "phone": "+1-202-555-0121",
+      "street_address": "121 Example Street",
+      "city": "Fairview",
+      "postal_code": "00021",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Harper Campbell",
+      "relationship": "Sibling",
+      "phone": "+1-202-555-0146"
+    },
+    "current_position": {
+      "job_title": "Project Coordinator",
+      "department": "Operations",
+      "employer_organization": "Example Organization",
+      "work_email": "skyler.collins.21.work@example.invalid",
+      "start_date": "2021-02-26"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Biology",
+      "institution": "North Valley College",
+      "year_completed": "2002"
+    },
+    "skills_experience": "Data analysis, reporting, and documentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Taylor",
+      "last_name": "Kim",
+      "date_of_birth": "1988-10-01",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "taylor.kim.22@example.invalid",
+      "phone": "+1-202-555-0122",
+      "street_address": "122 Example Street",
+      "city": "Madison",
+      "postal_code": "00022",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Taylor Smith",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0147"
+    },
+    "current_position": {
+      "job_title": "Data Specialist",
+      "department": "Research",
+      "employer_organization": "Example Organization",
+      "work_email": "taylor.kim.22.work@example.invalid",
+      "start_date": "2021-03-01"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Biology",
+      "institution": "Example State University",
+      "year_completed": "2024"
+    },
+    "skills_experience": "Data analysis, reporting, and documentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Terry",
+      "last_name": "Turner",
+      "date_of_birth": "1961-07-19",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "terry.turner.23@example.invalid",
+      "phone": "+1-202-555-0123",
+      "street_address": "123 Example Street",
+      "city": "Fairview",
+      "postal_code": "00023",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Drew Adams",
+      "relationship": "Parent",
+      "phone": "+1-202-555-0148"
+    },
+    "current_position": {
+      "job_title": "Systems Administrator",
+      "department": "Research",
+      "employer_organization": "Example Organization",
+      "work_email": "terry.turner.23.work@example.invalid",
+      "start_date": "2021-04-09"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Business Administration",
+      "institution": "Lakeside Institute",
+      "year_completed": "1986"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Cameron",
+      "last_name": "Carter",
+      "date_of_birth": "1985-01-17",
+      "gender": "Female",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "cameron.carter.24@example.invalid",
+      "phone": "+1-202-555-0124",
+      "street_address": "124 Example Street",
+      "city": "Riverton",
+      "postal_code": "00024",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Cameron Smith",
+      "relationship": "Partner",
+      "phone": "+1-202-555-0149"
+    },
+    "current_position": {
+      "job_title": "Data Specialist",
+      "department": "Administration",
+      "employer_organization": "Example Organization",
+      "work_email": "cameron.carter.24.work@example.invalid",
+      "start_date": "2018-01-03"
+    },
+    "education": {
+      "highest_degree": "Bachelor's degree",
+      "field_of_study": "Business Administration",
+      "institution": "Example State University",
+      "year_completed": "2024"
+    },
+    "skills_experience": "Research methods, writing, and presentation",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  },
+  {
+    "personal_details": {
+      "first_name": "Dakota",
+      "last_name": "Diaz",
+      "date_of_birth": "2002-10-21",
+      "gender": "Male",
+      "nationality": "American"
+    },
+    "contact_information": {
+      "email": "dakota.diaz.25@example.invalid",
+      "phone": "+1-202-555-0125",
+      "street_address": "125 Example Street",
+      "city": "Riverton",
+      "postal_code": "00025",
+      "country": "United States"
+    },
+    "emergency_contact": {
+      "name": "Reese Smith",
+      "relationship": "Friend",
+      "phone": "+1-202-555-0150"
+    },
+    "current_position": {
+      "job_title": "Systems Administrator",
+      "department": "Information Technology",
+      "employer_organization": "Example Organization",
+      "work_email": "dakota.diaz.25.work@example.invalid",
+      "start_date": "2022-10-08"
+    },
+    "education": {
+      "highest_degree": "Doctoral degree",
+      "field_of_study": "Computer Science",
+      "institution": "Central Technical University",
+      "year_completed": "2022"
+    },
+    "skills_experience": "Technical support, troubleshooting, and training",
+    "notes": "Synthetic test record; not a real person.",
+    "date": "2026-12-10"
+  }
+]
