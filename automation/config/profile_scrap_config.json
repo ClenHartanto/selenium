@@ -25,11 +25,11 @@
     },
     "table": {
       "by": "XPATH",
-      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" table-scroll \")]//table"
+      "value": "//*[@data-region='profile-results']//table[.//tbody//tr] | //section[@aria-label='Profile directory']//table[.//tbody//tr[@data-record='profile']]"
     },
     "rows": {
       "by": "XPATH",
-      "value": "//*[contains(concat(\" \", normalize-space(@class), \" \"), \" table-scroll \")]//table/tbody/tr"
+      "value": ".//tbody//tr[@data-record='profile'] | .//tbody//tr[not(@data-record)]"
     },
     "row_detail_button": {
       "by": "XPATH",
